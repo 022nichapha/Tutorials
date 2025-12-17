@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tutorials</title>
+
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 20px 40px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1,h2 {
+            color: rgb(227, 66, 120);
+        }
+        ul {
+            list-style-type: square;
+        }
+        li{
+            color: rgb(12, 21, 152);
+        }
+        a{
+            text-decoration: none;
+            color: rgb(12, 21, 152);
+        }
+        a:hover{
+            text-decoration: underline;
+            color: rgb(207, 24, 33);
+        }
+        pre {
+            background-color: #e2e0ff;
+            border-left: 4px solid rgb(26, 128, 212);
+            padding: 10px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        section {
+            background-color: #ffffff;
+            border: 2px solid #c8c8c8;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        section:nth-child(even) {
+            background-color: #f0f8ff;
+        }
+        .top-link {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #d12321;
+        }
+        .top-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<h1>HTML Tutorials</h1>
+<p>Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
+
+<h2>Topics</h2>
+<ul>
+    <li><a href="#Introduction">Introduction to HTML</a></li>
+    <li><a href="#Structure">HTML Document Structure</a></li>
+    <li><a href="#Heading">Heading</a></li>
+    <li><a href="#paragraphs">Paragraph</a></li>
+    <li><a href="#Formatting">Text Formatting</a></li>
+    <li><a href="#Links">Creating Links</a></li>
+    <li><a href="#Lists">Lists (Ordered and Unordered)</a></li>
+    <li><a href="#Images">Adding Images</a></li>
+    <li><a href="#Tables">Creating Tables</a></li>
+    <li><a href="#Forms">HTML Forms</a></li>
+    <li><a href="#Semantic">Semantic HTML</a></li>
+</ul>
+<hr>
+
+<!-- Section 1 -->
+<section id="Introduction">
+<h2>Introduction to HTML</h2>
+<pre>
+- HTML stands for Hyper Text Markup Language
+- HTML is the standard markup language for creating Web pages
+- HTML describes the structure of a Web page
+- HTML consists of a series of elements
+- HTML elements tell the browser how to display the content
+- HTML elements are represented by tags
+- HTML tags label pieces of content such as "heading", "paragraph", "table", and so on
+- Browsers do not display the HTML tags, but use them to render the content of the page
+- HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages
+- HTML is not a programming language, but a markup language
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 2 -->
+<section id="Structure">
+<h2>HTML Document Structure</h2>
+<pre>
+- &lt;!DOCTYPE html&gt;: ระบุว่าเป็นเอกสาร HTML5
+- &lt;html&gt;: เป็นรากของเอกสาร HTML
+- &lt;head&gt;: ส่วนข้อมูลเมตา เช่น &lt;title&gt;
+- &lt;body&gt;: ส่วนแสดงผลบนหน้าเว็บ
+- Opening tag: &lt;h1&gt;, Closing tag: &lt;/h1&gt;
+- Attributes เช่น href, src, width, height
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 3 -->
+<section id="Heading">
+<h2>Heading</h2>
+<pre>
+- &lt;h1&gt;: Heading 1
+- &lt;h2&gt;: Heading 2
+- &lt;h3&gt;: Heading 3
+- &lt;h4&gt;: Heading 4
+- &lt;h5&gt;: Heading 5
+- &lt;h6&gt;: Heading 6
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 4 -->
+<section id="paragraphs">
+<h2>Paragraph</h2>
+<pre>
+- &lt;p&gt;: Paragraph tag ใช้สำหรับย่อหน้า
+- Browsers จะแสดงข้อความใน &lt;p&gt; เป็นย่อหน้าแยกบรรทัด
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 5 -->
+<section id="Formatting">
+<h2>Text Formatting</h2>
+<pre>
+- &lt;b&gt;: Bold
+- &lt;strong&gt;: Important
+- &lt;i&gt;: Italic
+- &lt;em&gt;: Emphasized
+- &lt;u&gt;: Underline
+- &lt;ins&gt;: Inserted
+- &lt;del&gt;: Deleted
+- &lt;small&gt;: Smaller text
+- &lt;big&gt;: Bigger text
+- &lt;mark&gt;: Highlight text
+- &lt;sub&gt;: Subscript
+- &lt;sup&gt;: Superscript
+- &lt;blockquote&gt;: Block quote
+- &lt;q&gt;: Inline quote
+- &lt;code&gt;: Code snippet
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 6 -->
+<section id="Links">
+<h2>Creating Links</h2>
+<pre>
+- &lt;a href="url"&gt;Link text&lt;/a&gt;
+- target: _blank (new tab), _self (same tab)
+- Anchor link: &lt;a href="#section"&gt;Go to section&lt;/a&gt;
+- Email link: &lt;a href="mailto:example@mail.com"&gt;Email us&lt;/a&gt;
+- Download link: &lt;a href="file.txt" download&gt;Download&lt;/a&gt;
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 7 -->
+<section id="Lists">
+<h2>Lists (Ordered and Unordered)</h2>
+<pre>
+- &lt;ul&gt;: Unordered list
+- &lt;ol&gt;: Ordered list
+- &lt;li&gt;: List item
+- ตัวอย่าง:
+&lt;ul&gt;
+  &lt;li&gt;Coffee&lt;/li&gt;
+  &lt;li&gt;Tea&lt;/li&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+  &lt;li&gt;Coffee&lt;/li&gt;
+  &lt;li&gt;Tea&lt;/li&gt;
+  &lt;li&gt;Milk&lt;/li&gt;
+&lt;/ol&gt;
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 8 -->
+<section id="Images">
+<h2>Adding Images</h2>
+<pre>
+- &lt;img src="url" alt="description"&gt;
+- width & height: กำหนดขนาด
+- align: left, right
+- border: เพิ่มเส้นขอบ
+- Link image: &lt;a href="url"&gt;&lt;img src="image.jpg"&gt;&lt;/a&gt;
+- Image gallery: ใช้ div + flexbox
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 9 -->
+<section id="Tables">
+<h2>Creating Tables</h2>
+<pre>
+- &lt;table&gt;: Table
+- &lt;tr&gt;: Table row
+- &lt;th&gt;: Table header
+- &lt;td&gt;: Table data/cell
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 10 -->
+<section id="Forms">
+<h2>HTML Forms</h2>
+<pre>
+- &lt;form&gt;: ครอบข้อมูลฟอร์ม
+- action & method: กำหนดปลายทาง GET/POST
+- Input types: text, password, email, radio, checkbox, date, file
+- &lt;textarea&gt;: ช่องข้อความใหญ่
+- &lt;select&gt; / &lt;option&gt;: เมนูแบบเลื่อนลง
+- &lt;button&gt; / &lt;input type="submit"&gt; / &lt;input type="reset"&gt;
+- &lt;label&gt;: ป้ายกำกับสำหรับ input
+- Validation: required, min, max, pattern
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+<!-- Section 11 -->
+<section id="Semantic">
+<h2>Semantic HTML</h2>
+<pre>
+- &lt;header&gt;: Header ของเอกสารหรือ section
+- &lt;nav&gt;: Navigation links
+- &lt;section&gt;: Section ของเนื้อหา
+- &lt;article&gt;: Article
+- &lt;aside&gt;: ข้อมูลด้านข้าง
+- &lt;footer&gt;: Footer ของเอกสารหรือ section
+</pre>
+<a class="top-link" href="#">Top</a>
+</section>
+
+</body>
+</html>
